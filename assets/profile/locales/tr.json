@@ -1,0 +1,91 @@
+{
+  "system": "// SİSTEM AKTİF",
+  "hero": [
+    "DÜNYAMA",
+    "HOŞ GELDİN!"
+  ],
+  "hello": "Ben Alper.",
+  "welcome": "Dünyama hoş geldin! Ben Alper.",
+  "intro": [
+    [
+      "Doğuş Üniversitesi Yazılım Mühendisliği",
+      "son sınıf öğrencisiyim."
+    ],
+    [
+      "Fikirleri gerçek ürünlere dönüştürüyor,",
+      "ölçeklenebilir yazılım sistemleri",
+      "geliştiriyor ve açık kaynak dünyasına",
+      "katkı sağlıyorum."
+    ]
+  ],
+  "journey": "Profesyonel Yolculuğum",
+  "jobs": [
+    [
+      [
+        "Full-Stack ve Yapay Zekâ",
+        "Geliştirme Stajyeri"
+      ],
+      "Haziran 2026 – Eylül 2026"
+    ],
+    [
+      [
+        "Full-Stack Geliştirme Stajyeri"
+      ],
+      "Temmuz 2025 – Ağustos 2025"
+    ]
+  ],
+  "interests": "Hakkımda",
+  "story": "Profesyonel Yolculuğum ve Hakkımda",
+  "about": [
+    "Full-Stack Geliştirme",
+    "Sistem Tasarımı ve Mimari",
+    "Açık Kaynak Katkıları"
+  ],
+  "featured": "Öne Çıkan Projeler",
+  "projects": {
+    "pda": [
+      "Açık kaynaklı proje ve görev yönetimi",
+      "platformu."
+    ],
+    "klauvie": [
+      "Yapay zekâ destekli kodlama",
+      "oturumlarını takip etmek için geliştirilen",
+      "açık kaynaklı masaüstü uygulaması."
+    ],
+    "colverano": [
+      "Uluslararası bir müşteri için geliştirilen",
+      "dijital ajans platformu."
+    ],
+    "restofy": [
+      "Restoran teknolojileri ve dijital yönetim",
+      "çözümleri geliştiren GitHub",
+      "organizasyonu."
+    ],
+    "pdf-reme": [
+      "Günlük PDF işlemlerini kolaylaştıran",
+      "açık kaynaklı PDF araçları."
+    ],
+    "ltz": [
+      "Oyuncuların oyun keşfettiği, inceleme",
+      "yazdığı ve takım arkadaşı bulduğu",
+      "sosyal platform."
+    ]
+  },
+  "more": "Diğer açık kaynak projelerimi keşfet",
+  "skills": "Teknik Yetkinlikler",
+  "architecture": "Yazılım Mimarisi",
+  "styles": [
+    "Modüler Monolit",
+    "Mikroservisler"
+  ],
+  "closing": [
+    "BİRLİKTE",
+    "ÜRETELİM."
+  ],
+  "end": "Birlikte üretelim.",
+  "copy": [
+    "Yeni fikirlere, iş fırsatlarına",
+    "ve iş birliklerine açığım."
+  ],
+  "email": "E-posta"
+}

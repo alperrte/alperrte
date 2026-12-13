@@ -1,46 +1,13 @@
 <div align="center">
-
-<a href="README.md"><img src="assets/language/tr-active.svg" width="132" alt="Türkçe"></a>&nbsp;<a href="README_EN.md"><img src="assets/language/en-passive.svg" width="132" alt="English"></a>
-<img src="assets/hero/hero-tr.svg" width="100%" alt="Alper Temiz — Yazılım Mühendisliği Öğrencisi, Junior Full-Stack Developer / AI/ML Engineer">
-
-<a href="https://www.linkedin.com/in/alpertemizz/"><img src="assets/buttons/linkedin.svg" width="140" alt="LinkedIn"></a>&nbsp;<a href="mailto:alpertemiz15@gmail.com"><img src="assets/buttons/gmail.svg" width="236" alt="alpertemiz15@gmail.com"></a>&nbsp;<a href="assets/cv/Alper_Temiz_CV_EN.pdf"><img src="assets/buttons/cv.svg" width="100" alt="CV"></a>
-
-<img src="assets/dividers/hero-divider.svg" width="100%" alt="">
-
-<img src="assets/about/about-tr.svg" width="100%" alt="Ben Kimim? — Eğitim, deneyim ve çalışma yaklaşımı">
-
-<img src="assets/dividers/hero-divider.svg" width="100%" alt="">
-
+<picture><source media="(max-width: 1279px)" srcset="assets/profile/shared/prompt-mobile.svg"><img align="top" src="assets/profile/shared/prompt.svg" width="66%" alt="&gt; alperrte.dev_"></picture><a href="README_TR.md"><picture><source media="(max-width: 1279px)" srcset="assets/profile/en/lang-tr-mobile.svg"><img align="top" src="assets/profile/en/lang-tr.svg" width="17%" alt="Türkçe"></picture></a><a href="README.md"><picture><source media="(max-width: 1279px)" srcset="assets/profile/en/lang-en-mobile.svg"><img align="top" src="assets/profile/en/lang-en.svg" width="17%" alt="English"></picture></a><br>
+<picture><source media="(max-width: 1279px)" srcset="assets/profile/en/hero-mobile.svg"><img align="top" src="assets/profile/en/hero.svg" width="100%" alt="Welcome to my world. I'm Alper. — I'm a final-year Software Engineering student at Doğuş University. I turn ideas into real products, build scalable software systems, and contribute to the open-source community."></picture><br>
+<picture><source media="(max-width: 1279px)" srcset="assets/profile/en/story-mobile.svg"><img align="top" src="assets/profile/en/story.svg" width="100%" alt="Professional Journey and About Me — ILGE Yapay Zekâ · Full-Stack &amp; AI Developer Intern · Jun 2026 – Sep 2026 · Teknopark İstanbul · Full-Stack Developer Intern · Jul 2025 – Aug 2025 · Full-Stack Development · System Design &amp; Architecture · Open Source Contributions"></picture><br>
+<picture><source media="(max-width: 1279px)" srcset="assets/profile/en/projects/title-mobile.svg"><img align="top" src="assets/profile/en/projects/title.svg" width="100%" alt="Featured Projects"></picture><br>
+<a href="https://pd-assistant.com"><picture><source media="(max-width: 1279px)" width="100%" srcset="assets/profile/en/projects/pda-mobile.svg"><img align="top" src="assets/profile/en/projects/pda.svg" width="50%" alt="Project Delivery Assistant (PDA) — An open-source project and task management platform."></picture></a><a href="https://github.com/alperrte/klauvie"><picture><source media="(max-width: 1279px)" width="100%" srcset="assets/profile/en/projects/klauvie-mobile.svg"><img align="top" src="assets/profile/en/projects/klauvie.svg" width="50%" alt="Klauvie — An open-source desktop application for tracking AI coding sessions, currently in development."></picture></a><br>
+<a href="https://colverano.com"><picture><source media="(max-width: 1279px)" width="100%" srcset="assets/profile/en/projects/colverano-mobile.svg"><img align="top" src="assets/profile/en/projects/colverano.svg" width="50%" alt="Colverano — A digital agency platform built for an international client."></picture></a><a href="https://github.com/Restofy-Team"><picture><source media="(max-width: 1279px)" width="100%" srcset="assets/profile/en/projects/restofy-mobile.svg"><img align="top" src="assets/profile/en/projects/restofy.svg" width="50%" alt="Restofy — A GitHub organization developing technology and digital management solutions for restaurants."></picture></a><br>
+<a href="https://github.com/alperrte/pdf-reme"><picture><source media="(max-width: 1279px)" width="100%" srcset="assets/profile/en/projects/pdf-reme-mobile.svg"><img align="top" src="assets/profile/en/projects/pdf-reme.svg" width="50%" alt="PDF-REME — Open-source PDF tools for everyday tasks."></picture></a><a href="https://github.com/alperrte/lobbytwozero"><picture><source media="(max-width: 1279px)" width="100%" srcset="assets/profile/en/projects/ltz-mobile.svg"><img align="top" src="assets/profile/en/projects/ltz.svg" width="50%" alt="LobbyTwoZero (LTZ) — A social platform for discovering games, writing reviews, and finding teammates."></picture></a><br>
+<a href="https://github.com/alperrte?tab=repositories"><picture><source media="(max-width: 1279px)" srcset="assets/profile/en/more-mobile.svg"><img align="top" src="assets/profile/en/more.svg" width="100%" alt="Explore my other open-source projects"></picture></a><br>
+<picture><source media="(max-width: 1279px)" srcset="assets/profile/en/skills-mobile.svg"><img align="top" src="assets/profile/en/skills.svg" width="100%" alt="Technical Skills — Java, Spring Boot, Python, TypeScript, Rust, React, Next.js, Tailwind CSS, Tauri, PostgreSQL, SQLite, Ollama, GitHub, Docker. Software Architecture — Modular Monolith, Microservices."></picture><br>
+<picture><source media="(max-width: 1279px)" srcset="assets/profile/en/closing-mobile.svg"><img align="top" src="assets/profile/en/closing.svg" width="100%" alt="Let's build together. — I'm open to new ideas, career opportunities, and collaborations."></picture><br>
+<a href="https://www.linkedin.com/in/alpertemizz/"><picture><source media="(max-width: 1279px)" srcset="assets/profile/contact/linkedin-mobile.svg"><img align="top" src="assets/profile/contact/linkedin.svg" width="33.33333%" alt="LinkedIn"></picture></a><a href="mailto:alpertemiz15@gmail.com"><picture><source media="(max-width: 1279px)" srcset="assets/profile/en/mail-mobile.svg"><img align="top" src="assets/profile/en/mail.svg" width="33.33333%" alt="Email"></picture></a><a href="assets/cv/Alper_Temiz_CV_EN.pdf"><picture><source media="(max-width: 1279px)" srcset="assets/profile/contact/cv-mobile.svg"><img align="top" src="assets/profile/contact/cv.svg" width="33.33333%" alt="CV"></picture></a>
 </div>
-
-<div align="center">
-
-<img src="assets/projects/cards/header-tr.svg" width="100%" alt="Öne Çıkan Projeler">
-
-</div>
-
-<a href="https://pd-assistant.com"><img src="assets/projects/cards/pd-assistant-tr.svg" width="100%" alt="Project Delivery Assistant — canlı site (pd-assistant.com)"></a>
-
-<a href="https://github.com/alperrte/pdf-reme"><img src="assets/projects/cards/pdf-reme-tr.svg" width="100%" alt="PDF-REME — GitHub repository"></a>
-
-<a href="https://github.com/alperrte/QResto"><img src="assets/projects/cards/qresto-tr.svg" width="100%" alt="QResto — GitHub repository"></a>
-
-<a href="https://ilgeai.com"><img src="assets/projects/cards/ilgeai-website-tr.svg" width="100%" alt="ILGEAI Website — canlı site"></a>
-
-<a href="https://github.com/alperrte/Staffly"><img src="assets/projects/cards/staffly-tr.svg" width="100%" alt="Staffly — GitHub repository"></a>
-
-<img src="assets/dividers/hero-divider.svg" width="100%" alt="">
-
-<img src="assets/skills/technical-skills-tr.svg" width="100%" alt="Alper Temiz teknik yetkinlikler">
-
-<img src="assets/dividers/hero-divider.svg" width="100%" alt="">
-
-<img src="assets/contact/contact-header-tr.svg" width="100%" alt="Birlikte Çalışalım">
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/alpertemizz/"><img src="assets/contact/linkedin.svg" width="146" alt="LinkedIn"></a>&nbsp;<a href="mailto:alpertemiz15@gmail.com"><img src="assets/contact/email-tr.svg" width="198" alt="E-posta Gönder"></a>&nbsp;<a href="assets/cv/Alper_Temiz_CV_EN.pdf"><img src="assets/contact/cv-tr.svg" width="152" alt="CV'yi Gör"></a>
-
-</div>
-
-<img src="assets/contact/footer-tr.svg" width="100%" alt="Alper Temiz">

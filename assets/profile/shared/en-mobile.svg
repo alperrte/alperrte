@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 71.91000000000001 60" width="71.91000000000001" height="60" role="img" aria-labelledby="title desc">
+<title id="title">English</title><desc id="desc">English</desc>
+<style>
+@font-face{font-family:chakrapetch;src:url(data:font/woff2;base64,d09GMgABAAAAAALYAA4AAAAABaAAAAKDAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgTQcMAZgAFQRCAqDFIJDATYCJAMgCxIABCAFgRgHIBtKBCAuB3gyTLpwAqJP1YgzEthfD0TibIIzIqjfD927/0SIFbAw0UitAmQV2YkqkDMoVFlGFWQr0fb7/6397pudb+K4JtEVxCw0CJFuWTQSSXQOyUomR2yY+8APl1dTYmZu6n8A3tpJOIc0eFO3Lj4KZAgBJxydK5QV2DywhBJ4H7NvcR5xEUHOzXms6jOayAj67QK0AEiEaBACTfKaCEsrgyKcV5dO9+G8u7m0BScO1AoQV84d70MLAgSO0WL0GjBWQB8/okIIYSAwagQKqDCMFTCoCscRFUbAqWkQRo2BChBNKOqz5UVlMsyGMbaXnMo3Ksj7eRBsXgvjuJrIAw3AhVuzuDQQdaXfSfX3f8r3DAQQv3MwTAAJKtBDQKAH1wVaaDFcvy279p3UYtmG8MwtIoLzA9VqBzQAOkAjuAmeAygAAtuAOlp6GswNpbT1nzDBKObeKWKLHAa55s4Qm+RKaZZC3K9v096snDAwZULqq5kmMfUnorO5XVtTVfNKbOZNR5ph0A604QuRD4XSKtEXUlaueRmxpevN/7efpCPp9fjk38Cvs1e2LbNH+s7DY3c9Wup6W9+In+u9ryz26W4X27bk9/3XRsfR+tbErsHL/f2z8xP2/fML8W0Nh7q+V75k4Of2b7o8Ke9o/bW1Z3z82knuLYmfar/Xv/9GLlz4OnZ8T/X44hAv5Aw4utwOECDgxcDnTlja/jVQ/YAdT37CTpONSNSyNT8EDQYI+Hc7jxugGIR+Q+42jRfpzmk1Oa4trBpDrTtHtaVXAoEGQQwQ0FU0EFBpRLxQIkbLi7i46DdTi+rRa9OSHceWRI1ac2rFph4Hdq1aIqMTB1vyBFSqVw0AAAA=) format("woff2")}
+.chakrapetch{font-family:chakrapetch,sans-serif}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="71.91000000000001" height="60" fill="#080B0F" />
+<text class="chakrapetch" x="35.955000000000005" y="38" font-size="16" fill="#B3BAC3"  text-anchor="middle">English</text>
+<rect x="11.955000000000005" y="48" width="48" height="2" fill="#30363D" />
+</svg>

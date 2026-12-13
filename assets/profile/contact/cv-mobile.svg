@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 141 82" width="141" height="82" role="img" aria-labelledby="title desc">
+<title id="title">CV</title><desc id="desc">CV</desc>
+<style>
+@font-face{font-family:chakrapetch;src:url(data:font/woff2;base64,d09GMgABAAAAAAHkAA4AAAAABAgAAAGVAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbehwwBmAAPBEICmxyATYCJAMMCwgABCAFgRgHIBsTAwAeh7Ez+oePilrIjkM8/P8yd9//s5tkNpRWiuZEQpdYjgdZunEQG4lqRTGJDOBehMxPb95amFBMETRPMaPMggSCbje8wHWH24y9KSL6uEArIIQkhEBpvLnyytUbd+p58djNy3rePHvsnJ4KqCqBuHDq+mXNCIRC0iw0SwYqMNJESYbqD9V3hAQITDmliSZfh8E0uANAkRamd2qku2kvNvQXxmHTYzw0AxAAsGLlhqE9scLu3PE/RUeajYD4kd5hqIyEjJ6yQE+FsagrhGSF3VUFxlYfqqcCEKKqdAEZ1JEwEKMBBSBEz+Y9eU+nXcpYXG5N2xpLomFn65HGoYbqB8vZ1z9dv7776tULt+d9MfzycM+7feHq1d1a3t5/1i95w/1/bwGB4JfHH450Wfi7uSl/hvZbRz9C+6vpLUpSW3onNEkg+Mex6ZFSmdoEACCnTfanR+aku0qBrKcAAQCAwmxZFC1CX2ZJmvWVwnBD36xuqOVWOOuYC647ZqitTrnphLOWu+Kikzvx0BjZJM+KVj03HQ==) format("woff2")}
+.chakrapetch{font-family:chakrapetch,sans-serif}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="141" height="82" fill="#080B0F" />
+<rect x="8" y="12" width="125" height="52" fill="#101216" rx="5" stroke="#FFC107" stroke-width="1"/>
+<g transform="translate(42.5 28) scale(.83)" fill="#FFC107" color="#FFC107"><path d="M2 1H14L20 7V23H2ZM13 1V8H20M6 13H16M6 17H13" fill="none" stroke="currentColor" stroke-width="2"/></g>
+<text class="chakrapetch" x="70.5" y="44" font-size="18" fill="#F4F6F8"  >CV</text>
+</svg>

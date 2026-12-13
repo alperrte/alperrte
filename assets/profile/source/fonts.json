@@ -1,0 +1,123 @@
+{
+  "shared/prompt": [
+    "shared-prompt-jetbrainsmono"
+  ],
+  "shared/tr": [
+    "shared-tr-chakrapetch"
+  ],
+  "shared/en": [
+    "shared-en-chakrapetch"
+  ],
+  "tr/hero": [
+    "tr-hero-chakrapetch",
+    "tr-hero-inter",
+    "tr-hero-jetbrainsmono"
+  ],
+  "tr/story": [
+    "tr-story-chakrapetch",
+    "tr-story-inter"
+  ],
+  "tr/projects/title": [
+    "tr-projects-title-chakrapetch"
+  ],
+  "tr/projects/pda": [
+    "tr-projects-pda-chakrapetch",
+    "tr-projects-pda-inter"
+  ],
+  "tr/projects/klauvie": [
+    "tr-projects-klauvie-chakrapetch",
+    "tr-projects-klauvie-inter"
+  ],
+  "tr/projects/colverano": [
+    "tr-projects-colverano-chakrapetch",
+    "tr-projects-colverano-inter"
+  ],
+  "tr/projects/restofy": [
+    "tr-projects-restofy-chakrapetch",
+    "tr-projects-restofy-inter"
+  ],
+  "tr/projects/pdf-reme": [
+    "tr-projects-pdf-reme-chakrapetch",
+    "tr-projects-pdf-reme-inter"
+  ],
+  "tr/projects/ltz": [
+    "tr-projects-ltz-chakrapetch",
+    "tr-projects-ltz-inter"
+  ],
+  "tr/more": [
+    "tr-more-chakrapetch"
+  ],
+  "tr/skills": [
+    "tr-skills-chakrapetch",
+    "tr-skills-inter"
+  ],
+  "tr/closing": [
+    "tr-closing-chakrapetch",
+    "tr-closing-inter"
+  ],
+  "contact/linkedin": [
+    "contact-linkedin-chakrapetch"
+  ],
+  "contact/mail": [
+    "contact-mail-chakrapetch"
+  ],
+  "contact/cv": [
+    "contact-cv-chakrapetch"
+  ],
+  "en/hero": [
+    "en-hero-chakrapetch",
+    "en-hero-inter",
+    "en-hero-jetbrainsmono"
+  ],
+  "en/story": [
+    "en-story-chakrapetch",
+    "en-story-inter"
+  ],
+  "en/projects/title": [
+    "en-projects-title-chakrapetch"
+  ],
+  "en/projects/pda": [
+    "tr-projects-pda-chakrapetch",
+    "en-projects-pda-inter"
+  ],
+  "en/projects/klauvie": [
+    "tr-projects-klauvie-chakrapetch",
+    "en-projects-klauvie-inter"
+  ],
+  "en/projects/colverano": [
+    "tr-projects-colverano-chakrapetch",
+    "en-projects-colverano-inter"
+  ],
+  "en/projects/restofy": [
+    "tr-projects-restofy-chakrapetch",
+    "en-projects-restofy-inter"
+  ],
+  "en/projects/pdf-reme": [
+    "tr-projects-pdf-reme-chakrapetch",
+    "en-projects-pdf-reme-inter"
+  ],
+  "en/projects/ltz": [
+    "tr-projects-ltz-chakrapetch",
+    "en-projects-ltz-inter"
+  ],
+  "en/more": [
+    "en-more-chakrapetch"
+  ],
+  "en/skills": [
+    "en-skills-chakrapetch",
+    "tr-skills-inter"
+  ],
+  "en/closing": [
+    "en-closing-chakrapetch",
+    "en-closing-inter"
+  ],
+  "en/lang-tr": [
+    "shared-tr-chakrapetch"
+  ],
+  "en/lang-en": [
+    "shared-en-chakrapetch"
+  ],
+  "en/mail": [
+    "en-mail-chakrapetch"
+  ]
+}

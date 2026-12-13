@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 141 82" width="141" height="82" role="img" aria-labelledby="title desc">
+<title id="title">LinkedIn</title><desc id="desc">LinkedIn</desc>
+<style>
+@font-face{font-family:chakrapetch;src:url(data:font/woff2;base64,d09GMgABAAAAAALUAA4AAAAABYgAAAKAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgUYcMAZgAFwRCAqCYIIWATYCJAMgCxIABCAFgRgHIBs3BCAuBuwWeQyLMdYu5cIm8vh2UxaG8VDsl77dOw6gCsvYnA2WSAGwJFCnihpYmCogYWB8VMF1Klnm+//t1+6bWXHB5bOYazbJhOSZRloa3omWODSADTi1iEcIaNBN7wQdwUn9D4Drd9qZ1k8UQsAJd95llOWBZVb2+j6R8UY2+shgeqt8yG9hzdXlVxSgE0AiRIoQaEpSgK9c3dQF05nxrRWYzs6Nz8NEBBRFAeL00Y0VyECAIMLIMAoCxkYExgQQERT/QSAMA4ETI4SDxCQQgZYYEQ5A8QMAkIiIFAQxjiPsQQT9ETlFGvZwzxYAyilkXAXyRgZsaA8c+2RFElAHgAAAVqxs9Dm3zkrpe+mUvycggPidHzCBgwQlMIgjMEikDnSTYSTqNZk2b9FKIRSbKrpXnnjogXsFgLtvoEI9gDqgFzTBbnAJQBmOAFmJyhKVTFeVidSa0Q6RorhqqLaXejvaS0yKupq926mnKSihi13dVFI7kkOJrs7BiGVqNEo7SgjNjA62Ppkpezu6dip6mlDs7kBvR3cqeKzZlYrq96fxUyw0O6gf2fwxdTxwbPbpeYefrm5qaorfrrZ17FcKl3setsk8Gjo2az8+ez9V9r+vQy2bmPQuTdr/sF95O8s+Vn/x8/xs/9b0R+/2bt+d3fy9iN582/K5bfrX5c0dHRcrKweHo4YtI6OBNhAg4N3g10e1wr96jf/C4g68w+JbIAuylW+CFAMEnNTkLgEQRxDk69lsIExqMlO58DpZKyt08jOfkG0EBOosGCDYqCwPR2U5iA1GwcjYhEiA75tJ+FSoNGfcog3jfNpM2zJpToVVS6YkQV/4xlMtB1XxshYAAA==) format("woff2")}
+.chakrapetch{font-family:chakrapetch,sans-serif}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="141" height="82" fill="#080B0F" />
+<rect x="8" y="12" width="125" height="52" fill="#101216" rx="5" stroke="#FFC107" stroke-width="1"/>
+<g transform="translate(21.5 28) scale(.83)" fill="#FFC107" color="#FFC107"><path d="M1 7h4v13H1zm7 0h4v2q2-3 5-2 4 0 4 6v7h-4v-7q0-5-5-1v8H8Z"/><circle cx="3" cy="3" r="2.3"/></g>
+<text class="chakrapetch" x="50.5" y="44" font-size="18" fill="#F4F6F8"  >LinkedIn</text>
+</svg>

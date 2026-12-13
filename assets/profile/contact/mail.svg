@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 82" width="282" height="82" role="img" aria-labelledby="title desc">
+<title id="title">E-posta</title><desc id="desc">E-posta</desc>
+<style>
+@font-face{font-family:chakrapetch;src:url(data:font/woff2;base64,d09GMgABAAAAAAMIAA4AAAAABiQAAAK1AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbghocMAZgAFQRCAqDMIJZATYCJAMgCxIABCAFgRgHIBvGBAAuBuxm5RBxuisxFI2NUPYbhOVXhEPeCKL9frP3/QlimVCJJNMmZo1EiIROSlbqr4SqlQdfMfZ7u3ffJKoj5pFGqEwnBg72996bqPZlTYpznhPjktucpaS4RDfAvzbL3Mf1mzpVMxbmAv7nIQxwhKJj01g6Js+WC1a0OXQB90oBL3ir7rxyXr2G/8gzcgEFQCJSJILMjisxO8+VQsK9qbUeEh6dJhckSFD9E8TdRXM9hEBASFYW6l6ssJGEDwtSAlTfAcG+FZVdEJJ9fRurjAKUAFC9YSEfpz0Cat4EG8YPeR8esG4pSgVmbWBELwtpiREPFySzEtnh7jlAs8isCVheT9i0poD0nJTAynwTiEN1UQbaICDgbZmZ5eTAv31/tZv/Xeqf6QICxLfXYFRAghoMCYIh6QkolFna986kUWsVLHSDljH01ppttGECAIKqtIA20AcZPAEvAHWAYGYiKuJbISERIRl9AYYS6sYDt0KRI2VZiWooSlkKQ6SZYgtRZ7vlXxdJC8UEgs+w7vfC4ScvSSZOYQ5ZIiXbQsJhm5dHWSY/AiKWbbdzmR7VwpBwhMCuupc77JVQn3z9amlelDXJVppbvmB7zRrNL+Fu/CqjB+X2IHzqQAeDRd9YsTGouWvzdUNwfJVnd2TZpXbpyzvMm+IG3H51s5jMHdcLtn9D+2Ypebt5TQJhN58OeSe4ngz5nLzccXGg9+kNAUYjMyovhpo+KA5+LzLVDdq5nrnJxsnHmPbGVViPG5uNABAQGHtoejNEY/9Cgv1voZvxDLrXhUKrmjFp7TNmBL6Dng4jKN05BOJ24lHTDyElgv0kVJfUsCnFPKa0YsGGoG3AQKBNdReC6qEgHayBlXVAmpn8Z0UTLyicTDyameT4ZtPKwomsgZc1ZmZOmySy0vIHfNWqEwA=) format("woff2")}
+.chakrapetch{font-family:chakrapetch,sans-serif}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="282" height="82" fill="#080B0F" />
+<rect x="43" y="12" width="196" height="52" fill="#101216" rx="5" stroke="#FFC107" stroke-width="1"/>
+<g transform="translate(92 28) scale(.83)" fill="#FFC107" color="#FFC107"><path d="M1 4H23V20H1ZM1 5 12 14 23 5" fill="none" stroke="currentColor" stroke-width="2"/></g>
+<text class="chakrapetch" x="121" y="44" font-size="18" fill="#F4F6F8"  >E-posta</text>
+</svg>

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "pda",
+    "name": "Project Delivery Assistant (PDA)",
+    "url": "https://pd-assistant.com"
+  },
+  {
+    "id": "klauvie",
+    "name": "Klauvie",
+    "url": "https://github.com/alperrte/klauvie"
+  },
+  {
+    "id": "colverano",
+    "name": "Colverano",
+    "url": "https://colverano.com"
+  },
+  {
+    "id": "restofy",
+    "name": "Restofy",
+    "url": "https://github.com/Restofy-Team"
+  },
+  {
+    "id": "pdf-reme",
+    "name": "PDF-REME",
+    "url": "https://github.com/alperrte/pdf-reme"
+  },
+  {
+    "id": "ltz",
+    "name": "LobbyTwoZero (LTZ)",
+    "url": "https://github.com/alperrte/lobbytwozero"
+  }
+]

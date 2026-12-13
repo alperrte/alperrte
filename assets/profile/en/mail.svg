@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 82" width="282" height="82" role="img" aria-labelledby="title desc">
+<title id="title">Email</title><desc id="desc">Email</desc>
+<style>
+@font-face{font-family:chakrapetch;src:url(data:font/woff2;base64,d09GMgABAAAAAAKAAA4AAAAABQAAAAIuAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgR4cMAZgAEwRCAqCHIFqATYCJAMYCw4ABCAFgRgHIBvLAyCeBXZjdWiaMBNONK8w2hYRPK29ztu70F6YVFQVMqhKQCUrbCNMwQNbQtsPTzX2e7t3/yOm1kRLJiQ8MkynE+mEbE459FCi5oEk2L7bxd7/ALy1151+BddEjhBwwkHYIgosTyiEb2XBJfBCKiBPb9gi8gk1pXxBQDNAIoSDEMjSlTLLV3YOEnh+7nCbwOurc2sEsqCmgDh3Yn8bVwgIlnKl3OVTvkCvcMISQigEZQkDiSoaFE8ZwlCGgzCEECsKf6CdKVtHY7QEgDJVpjcOpIdpN6xrmTgoP9JBIyQFONOy5R2x7jTZKj7+f075Mc2EAPE7TcI4AwkK6GYIdLNKIXOlVJM5a7ZqMsLmse6sSQAgSE1tQD3QDA2wAY4ClABBKSHNAQ2u1oYc8uKpLN8Vu6pIz6ncY6RlR8oymHftkpwq7ZAsqqpU5txK3Weq0n2iMlLt0CxlU517w2Tnwcnaxz/Xrj4NXRl63b/2Y8q+/YmJ/0Xf+3745pyzG4LB25NVbc3vr1rVGDf5CPcV76n9WvlOuj7d/n1b7ZPbT2+r+HVja2/faUOjhfulva7Zub2x63zu5/y9E8m3AQGBV97veaht/r/GBvMNL3L4E1781CayUEykD8GFAoG3xOIAARJaArlIfeoyng6qS4tkha+ScFJXHFBJoF44BYJypWKGlG6IUIykXIWSFS/2zZxi1Wuwas6GfXNi9VpyaMGqejs2LVKqsV4Cs5KRrtrKBw==) format("woff2")}
+.chakrapetch{font-family:chakrapetch,sans-serif}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="282" height="82" fill="#080B0F" />
+<rect x="43" y="12" width="196" height="52" fill="#101216" rx="5" stroke="#FFC107" stroke-width="1"/>
+<g transform="translate(92 28) scale(.83)" fill="#FFC107" color="#FFC107"><path d="M1 4H23V20H1ZM1 5 12 14 23 5" fill="none" stroke="currentColor" stroke-width="2"/></g>
+<text class="chakrapetch" x="121" y="44" font-size="18" fill="#F4F6F8"  >Email</text>
+</svg>
