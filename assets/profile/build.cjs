@@ -583,7 +583,7 @@ ${rect(0, 0, w, h, B)}${background(n, w, h)}${body}</svg>\n`,
   let cards = projects.map(({id, url}) =>
     link(
       url,
-      `<picture><source media="(max-width: 1279px)" srcset="assets/profile/${locale}/projects/${id}-mobile.svg 0.5x">${image(path("projects/" + id), half).replace(' width="' + half + '"', "")}</picture>`,
+      `<picture><source media="(max-width: 1279px)" width="100%" srcset="assets/profile/${locale}/projects/${id}-mobile.svg">${image(path("projects/" + id), "50%")}</picture>`,
     ),
   );
   let readme = [
