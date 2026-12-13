@@ -1,0 +1,88 @@
+{
+  "system": "// SYSTEM ONLINE",
+  "hero": [
+    "WELCOME TO",
+    "MY WORLD."
+  ],
+  "hello": "I'm Alper.",
+  "welcome": "Welcome to my world. I'm Alper.",
+  "intro": [
+    [
+      "I'm a final-year Software Engineering",
+      "student at Doğuş University."
+    ],
+    [
+      "I turn ideas into real products, build",
+      "scalable software systems, and contribute",
+      "to the open-source community."
+    ]
+  ],
+  "journey": "Professional Journey",
+  "jobs": [
+    [
+      [
+        "Full-Stack & AI Developer Intern"
+      ],
+      "Jun 2026 – Sep 2026"
+    ],
+    [
+      [
+        "Full-Stack Developer Intern"
+      ],
+      "Jul 2025 – Aug 2025"
+    ]
+  ],
+  "interests": "About Me",
+  "story": "Professional Journey and About Me",
+  "about": [
+    "Full-Stack Development",
+    "System Design & Architecture",
+    "Open Source Contributions"
+  ],
+  "featured": "Featured Projects",
+  "projects": {
+    "pda": [
+      "An open-source project and task",
+      "management platform."
+    ],
+    "klauvie": [
+      "An open-source desktop application",
+      "for tracking AI coding sessions,",
+      "currently in development."
+    ],
+    "colverano": [
+      "A digital agency platform built for an",
+      "international client."
+    ],
+    "restofy": [
+      "A GitHub organization developing",
+      "technology and digital management",
+      "solutions for restaurants."
+    ],
+    "pdf-reme": [
+      "Open-source PDF tools for",
+      "everyday tasks."
+    ],
+    "ltz": [
+      "A social platform for discovering games,",
+      "writing reviews, and finding teammates."
+    ]
+  },
+  "more": "Explore my other open-source projects",
+  "skills": "Technical Skills",
+  "architecture": "Software Architecture",
+  "styles": [
+    "Modular Monolith",
+    "Microservices"
+  ],
+  "closing": [
+    "LET'S BUILD",
+    "TOGETHER."
+  ],
+  "end": "Let's build together.",
+  "copy": [
+    "I'm open to new ideas, career",
+    "opportunities, and collaborations."
+  ],
+  "email": "Email"
+}

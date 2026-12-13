@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 143.82000000000002 64" width="143.82000000000002" height="64" role="img" aria-labelledby="title desc">
+<title id="title">Türkçe</title><desc id="desc">Türkçe</desc>
+<style>
+@font-face{font-family:chakrapetch;src:url(data:font/woff2;base64,d09GMgABAAAAAAMYAA4AAAAABgAAAALEAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgV4cMAZgAFwRCAqDOIJlATYCJAMkCxQABCAFgRgHIBuoBCAuBuyG+mAZMVIYFzqOCUv1hSG5iuBtb5v3/h5l96DHXzCGeM5RqmuuNEkwgniURWiEOouw1ZEsVLVWWT2LvQeWyKE8RRge+N0boGeXpO1DxGhPAnYA2/+mWf0PYN869VAQBs6pW4OPmnyqFSDjAQ3nA1ubVD6EooWOB249CFy9mdKVMP7aI+oPCxgDJCMxSaVEUI0Yo6Ynd3/wP8XkZ4L/OTkmBfxooP8niMf/3EwwQ0CImIxxM6QGGkxUgBCDPmrKVAQRg7RDgyPR6GL0+QD0qQD0FW8+skH6zSFmgkgsJUFMTIBCJCXGoMBAUE1oXhCWxCU97C5pntugI1/JYGDXLY0rdEMVWAD+4GfZmbpJox/+fqjXv0OUT9IQBIhv2wZMUJAwwCaKYBPNBSzLmMRVgjS53vD/L5ZuYXp1aCf2XyDYTVD/rwosAutgEV7AG2AZxgBBjBI3ZAtyqwwOVk5m5igXF7ywJmlVzVk0q2DDtbaaD95VbEIhWIkgv4dH+UaQ47CbNjWdNf5kuaKasQUV1xcWcfy84NHwM/OgUJAWreSzEv7+p3WzYF6DrP7F+SxPNe/MpQb1GjqyLbKHc7pORXhiUviZPk+w3qxr4ZboVpyUiH1IfIJiFXj3bOhcy3unKZKUtBNv/Tn0LFpmExsn9bcpbzevKcw+KpqDilbbRj7miLb6ff+DCph98fPybcrOi46TrIDhXW1FNI93TIx0xbeAAP8hrHiYJtoFGQfZLSs1ITG+TmALAwZZKECAbciNnAMBgfe9qPsorsVfTNQ7MCuKvgJm67os/66kSZPcR0gZEHghRh4KANcABNYtpgeheYErNemmUyeNmEcHkV4Y3RF01whYNETqoI5ZLwmKOYoKC6QGIWcyNS4yIP2YJXps2UkWI02uGNK8JcgXJ5mtLOniJb7S5gWuoVL/PCxdBAAA) format("woff2")}
+.chakrapetch{font-family:chakrapetch,sans-serif}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="143.82000000000002" height="64" fill="#080B0F" />
+<text class="chakrapetch" x="71.91000000000001" y="38" font-size="18" fill="#FFC107"  text-anchor="middle">Türkçe</text>
+<rect x="47.91000000000001" y="48" width="48" height="2" fill="#FFC107" />
+</svg>

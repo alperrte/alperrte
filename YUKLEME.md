@@ -1,9 +1,8 @@
-# GitHub Profilini Güncelleme
+# GitHub profilini güncelleme
 
-1. Bu paketi klasöre çıkartın.
-2. `alperrte/alperrte` deposunda **Add file → Upload files** seçin.
-3. `README.md`, `README_EN.md`, `LICENSE`, `YUKLEME.md` ve `assets/` klasörünü repo köküne yükleyin.
-4. Eski `README.en.md`, `README.tr.md` veya eski görsel klasörlerini kaldırın.
-5. Commit mesajı olarak `Refresh light portfolio design` kullanabilirsiniz.
+[README.md](README.md) varsayılan İngilizce profildir. [README_TR.md](README_TR.md) Türkçe sürümdür. README_EN.md eski bağlantıları korur.
 
-> `README.md` Türkçe ana profildir. `README_EN.md` İngilizce sürümdür.
+1. [Üretim notlarına](assets/profile/SOURCES.md) göre ortak kaynakları veya dil dosyalarını düzenleyin.
+2. Depo kökünde `node assets/profile/build.cjs` çalıştırın. Node.js dışında paket kurulumu gerekmez.
+3. İki README’yi ve üretilen SVG’leri birlikte kontrol edin. Yeni karakterleri, mobil satır sonlarını, göreli dil bağlantılarını ve CV’yi doğrulayın.
+4. Kaynakları ve çıktıları aynı değişiklikte tutun. Yayından sonra GitHub profilinde iki dilin görsellerini, bağlantılarını ve hareket ayarlarını kontrol edin.
